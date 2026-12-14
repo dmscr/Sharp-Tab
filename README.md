@@ -2,7 +2,9 @@
 
 <img width="128" height="128" alt="icon128" src="https://github.com/user-attachments/assets/1fc0f89b-74b9-4142-ac30-de565cd7f6b6" />
 
-
+![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Size](https://img.shields.io/badge/Size-Tiny-lightgrey)
 
 
 Sharp Tab is a minimalist Chrome new tab page: sharp-edged search bar, customizable logo text and font, and terminal-style themes.
@@ -23,7 +25,7 @@ Click the `[ ... ]` button at the bottom-right (or it appears faintly on hover) 
 - Logo text, font, size, weight, letter spacing, color mode, uppercase, blinking cursor
 - Search engine (Google, DuckDuckGo, Bing, Brave, Ecosia), bar width, clock
 
-Fonts: Chrome extensions can't load remote web fonts, so the dropdown lists fonts that ship with most systems. Choose **Custom...** and type the name of any font installed on your computer (e.g. `JetBrains Mono`, `Fira Code`).
+> **Fonts:** Chrome extensions can't load remote web fonts, so the dropdown lists fonts that ship with most systems. Choose **Custom...** and type the name of any font installed on your computer (e.g. `JetBrains Mono`, `Fira Code`).
 
 ## Add your own theme
 
