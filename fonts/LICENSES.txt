@@ -1,0 +1,4 @@
+Bundled fonts and their licenses:
+- Anonymous Pro, Anton, Archivo Black, Poppins, Montserrat, Lora, Bitter, DM Sans, Roboto, Liberation Mono: SIL Open Font License 1.1 (https://openfontlicense.org)
+- DejaVu Sans Mono: Bitstream Vera / DejaVu free license (https://dejavu-fonts.github.io/License.html)
+You may delete any font file here and its @font-face rule in fonts.css; the extension still works.
