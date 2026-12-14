@@ -1,13 +1,19 @@
 # Sharp Tab
 
-A minimalist Chrome new tab page: sharp-edged search bar, customizable logo text and font, and terminal-style themes.
+<img width="128" height="128" alt="icon128" src="https://github.com/user-attachments/assets/1fc0f89b-74b9-4142-ac30-de565cd7f6b6" />
+
+
+
+
+Sharp Tab is a minimalist Chrome new tab page: sharp-edged search bar, customizable logo text and font, and terminal-style themes.
 
 ## Install (unpacked)
 
-1. Unzip `sharp-tab.zip` (you get a `sharp-tab` folder).
-2. Open `chrome://extensions` and enable **Developer mode** (top right).
-3. Click **Load unpacked** and choose the `sharp-tab` folder.
-4. Open a new tab.
+1. Install the latest release and download `Source code (.zip)`
+2. Unzip `sharp-tab.zip` (you get a `sharp-tab` folder).
+3. Open `chrome://extensions` and enable **Developer mode** (top right).
+4. Click **Load unpacked** and choose the `sharp-tab` folder.
+5. Open a new tab.
 
 ## Customize
 
